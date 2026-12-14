@@ -1,0 +1,7 @@
+---
+- name: Configure a baseline web server
+  hosts: webservers
+  become: true
+
+  roles:
+    - nginx
