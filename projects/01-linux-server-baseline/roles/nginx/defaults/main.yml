@@ -1,0 +1,8 @@
+---
+nginx_packages:
+  - nginx
+  - curl
+
+nginx_service_name: nginx
+web_page_title: "Ansible-managed web server"
+web_page_message: "This page is managed by Ansible."
