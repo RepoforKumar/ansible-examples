@@ -4,5 +4,6 @@ nginx_packages:
   - curl
 
 nginx_service_name: nginx
+nginx_document_root: "{{ '/var/www/html' if ansible_os_family == 'Debian' else '/usr/share/nginx/html' }}"
 web_page_title: "Ansible-managed web server"
 web_page_message: "This page is managed by Ansible."
